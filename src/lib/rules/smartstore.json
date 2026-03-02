@@ -1,0 +1,21 @@
+{
+  "id": "smartstore",
+  "name": "스마트스토어",
+  "version": "2024.1",
+  "categories": [
+    { "id": "fashion", "name": "패션의류/잡화", "sales_fee_rate": 0.06 },
+    { "id": "beauty", "name": "뷰티", "sales_fee_rate": 0.05 },
+    { "id": "sports", "name": "스포츠/레저", "sales_fee_rate": 0.05 },
+    { "id": "books", "name": "도서/음반/DVD", "sales_fee_rate": 0.05 },
+    { "id": "food", "name": "식품", "sales_fee_rate": 0.03 },
+    { "id": "home", "name": "홈/리빙", "sales_fee_rate": 0.04 },
+    { "id": "electronics", "name": "가전/디지털", "sales_fee_rate": 0.02 },
+    { "id": "other", "name": "기타", "sales_fee_rate": 0.02 }
+  ],
+  "payment_methods": [
+    { "id": "naverpay_card", "name": "네이버페이 (카드)", "fee_rate": 0.0374 },
+    { "id": "naverpay_point", "name": "네이버페이 (포인트)", "fee_rate": 0.0374 },
+    { "id": "transfer", "name": "계좌이체", "fee_rate": 0.0165 },
+    { "id": "virtual_account", "name": "가상계좌", "fee_rate": 0.01 }
+  ]
+}
